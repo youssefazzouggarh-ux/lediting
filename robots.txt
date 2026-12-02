@@ -1,4 +1,5 @@
 User-agent: *
-Allow: /
-
+Disallow: /cart
+Disallow: /search
+Disallow: /account
 Sitemap: https://lediting.shop/sitemap.xml

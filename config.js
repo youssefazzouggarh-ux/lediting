@@ -1,0 +1,1 @@
+window.LE_CONFIG={"currency":"USD","email":"contact@lediting.shop","gumroad":{"url":"https://gumroad.com/checkout","products":{"sfx-pack-200":"unpwv","morocco-drone-clips":"lwcpr","system-main-studio":"cecht"}},"shopify":null,"accountUrl":"https://gumroad.com/library","contactKey":"","newsletter":{}};
